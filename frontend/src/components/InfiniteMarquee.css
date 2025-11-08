@@ -1,0 +1,22 @@
+/* src/components/InfiniteMarquee.css */
+
+/* Keyframes for left-to-right scrolling */
+@keyframes marquee-left {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-100%); }
+}
+
+/* Keyframes for right-to-left scrolling (if needed, though left is common) */
+@keyframes marquee-right {
+  0% { transform: translateX(-100%); } /* Start off-screen to the left */
+  100% { transform: translateX(0%); }  /* End at original position */
+}
+
+/* Apply animations */
+.animate-marquee-left {
+  animation: marquee-left var(--marquee-speed) linear infinite;
+}
+
+.animate-marquee-right {
+  animation: marquee-right var(--marquee-speed) linear infinite;
+}
